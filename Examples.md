@@ -1,3 +1,5 @@
+You can send me your examples on Discord (`Blueyescat#0733`)!
+
 ## Example 1 - Server Console in Discord
 
 Have a server console channel in Discord with this script!
