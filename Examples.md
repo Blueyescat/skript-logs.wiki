@@ -10,4 +10,4 @@ Have a server console channel in Discord with this script!
 1. [skript-mirror](https://github.com/btk5h/skript-mirror/releases)
 1. [skript-logs](https://github.com/Blueyescat/skript-logs/releases)
 
-**Get the script:** [**Click Here**](https://gist.githubusercontent.com/Blueyescat/17623a34b3b9b0a0f7a501e5863a8e66/raw/24919dd3d9ac8978961a02eaaf74140c5d8482a2/ServerConsole.sk)
+**Get the script:** [**Click Here**](https://gist.githubusercontent.com/Blueyescat/891eb4e820c4811a4120b165e0edf399/raw/c919f75a0ed1758aef8322e21c47e70e3ccb833d/ServerConsole.sk)
