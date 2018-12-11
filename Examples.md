@@ -4,7 +4,7 @@ You can send me your examples on Discord (`Blueyescat#0733`)!
 
 Have a server console channel in Discord with this script!
 
-**Preview / How it Works:** https://image.ibb.co/eVLwGe/serverconsole.png
+**Preview / How it Works:** https://i.ibb.co/1q7hsqG/serverconsole.png
 
 **Requirements**
 1. [Skript 2.2+](https://github.com/SkriptLang/Skript/releases)
